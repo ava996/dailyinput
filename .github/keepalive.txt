@@ -1,2 +1,2 @@
-last keepalive: 2026-11-15T11:10:45Z
+last keepalive: 2026-12-01T21:29:03Z
 purpose: prevent GitHub from disabling scheduled workflows after 60 days of inactivity
